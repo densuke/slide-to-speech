@@ -535,11 +535,11 @@
         },
         "pdf2image": {
             "hashes": [
-                "sha256:eaa959bc116b420dd7ec415fcae49b98100dda3dd18cd2fdfa86d09f112f6d57",
-                "sha256:ecdd58d7afb810dffe21ef2b1bbc057ef434dabbac6c33778a38a3f7744a27e2"
+                "sha256:8b78401a5536f794da666a1f4002befc2d5898bd4c14b819a05cca16865425c8",
+                "sha256:d6afb16cf8558f494ec92142ab6ca03dff4f646faca5d7951af3412aa5c731f8"
             ],
             "index": "pypi",
-            "version": "==1.17.0"
+            "version": "==1.17.1"
         },
         "pillow": {
             "hashes": [
@@ -627,7 +627,6 @@
                 "sha256:ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b",
                 "sha256:ffea6b2986a797c84b6d1d27d4f43e0b83c73fc16281a930891cd237cf0d08fe"
             ],
-            "index": "pypi",
             "markers": "python_version >= '3.11'",
             "version": "==13.0.0"
         },
